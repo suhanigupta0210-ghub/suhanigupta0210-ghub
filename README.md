@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Suhani! 👋
 
-<!--
-**suhanigupta0210-ghub/suhanigupta0210-ghub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 2nd Year BTech Computer Science Engineering Student
 
-Here are some ideas to get you started:
+I'm a computer science student interested in programming, software development, and solving real-world problems through technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Currently learning Python and Java.
+- 💻 Exploring software development and data analytics.
+- 🔍 Interested in strengthening my problem-solving and programming skills.
+- 🚀 Building projects to gain practical experience.
+
+### 🛠️ Languages and Technologies
+
+- Python
+- Java
+- Streamlit
+- Pandas
+- Git & GitHub
+- JSON and CSV
+
+### 📌 Featured Project
+
+**Personal Expense Tracker**
+
+A Python-based application featuring:
+- Expense management
+- JSON data storage
+- Monthly budget tracking
+- Data analytics and visualisations
+- Streamlit dashboard
+- CSV report export
+
+[View Project](https://github.com/suhanigupta0210-ghub/Personal-Expense-Tracker)
+
+### 🎯 My Goal
+
+To continuously learn, build practical projects, and grow as a software developer.
